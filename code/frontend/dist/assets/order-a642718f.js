@@ -1,0 +1,1 @@
+import{r as e}from"./request-c1d6f867.js";function o(r){return e({url:"/order/list",method:"get",params:r})}function n(r){return e({url:`/order/${r}`,method:"get"})}function u(r){return e({url:`/order/${r}/cancel`,method:"put"})}export{n as a,u as c,o as g};

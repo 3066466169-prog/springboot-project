@@ -1,0 +1,1 @@
+import{r as t}from"./request-c1d6f867.js";function r(){return t({url:"/notification/list",method:"get"})}function i(){return t({url:"/notification/unread-count",method:"get"})}function e(n){return t({url:`/notification/${n}/read`,method:"put"})}function a(){return t({url:"/notification/read-all",method:"put"})}export{r as a,a as b,i as g,e as m};

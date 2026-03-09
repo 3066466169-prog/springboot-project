@@ -1,0 +1,1 @@
+import{r as e}from"./request-c1d6f867.js";function n(r){return e({url:"/shared/nearby",method:"get",params:r})}function u(r){return e({url:"/shared/rent",method:"post",data:r})}function o(r){return e({url:"/shared/return",method:"post",data:r})}export{o as a,n as g,u as r};
